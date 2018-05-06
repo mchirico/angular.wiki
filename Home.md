@@ -26,7 +26,7 @@ var helloFn = function helloFn(req, res) {
 
 
 // Return a newly generated UUID in the HTTP response.
-exports.getUuid = (req, res) => {
+exports.getHeroes = (req, res) => {
     var corsFn = cors();
     corsFn(req, res, function() {
         helloFn(req, res);
@@ -46,4 +46,9 @@ exports.getUuid = (req, res) => {
     "uuid": "^3.2.1"
   }
 }
+```
+## upload.sh
+```bash
+#!/bin/bash
+gcloud beta functions deploy getHeros --trigger-http
 ```
