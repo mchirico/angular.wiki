@@ -37,3 +37,13 @@ exports.getUuid = (req, res) => {
 
 
 ```
+
+## package.json
+```javascript
+{
+  "dependencies": {
+    "cors": "^2.8.4",
+    "uuid": "^3.2.1"
+  }
+}
+```
