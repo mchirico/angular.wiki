@@ -3,7 +3,7 @@
 ## index.js
 ```javascript
 
-const uuid = require('uuid');
+
 var cors = require('cors');
 const heroes = [
       { id: 11, name: 'Mr. Nice' },
@@ -19,17 +19,17 @@ const heroes = [
 ];
 
 // my function
-var helloFn = function helloFn(req, res) {
+var heroFn = function helloFn(req, res) {
     res.status(200)
         .send(heroes);
 };
 
 
-// Return a newly generated UUID in the HTTP response.
+
 exports.getHeroes = (req, res) => {
     var corsFn = cors();
     corsFn(req, res, function() {
-        helloFn(req, res);
+        heroFn(req, res);
     });
 
 };
@@ -42,8 +42,7 @@ exports.getHeroes = (req, res) => {
 ```javascript
 {
   "dependencies": {
-    "cors": "^2.8.4",
-    "uuid": "^3.2.1"
+    "cors": "^2.8.4"
   }
 }
 ```
