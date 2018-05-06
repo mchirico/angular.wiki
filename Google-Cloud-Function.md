@@ -50,3 +50,6 @@ exports.getHeroes = (req, res) => {
 gcloud beta functions deploy getHeroes --trigger-http
 
 ```
+
+### Work With Live Example
+[See this stackblitz](https://stackblitz.com/edit/angular-hero-mchirico)
