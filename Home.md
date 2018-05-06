@@ -25,7 +25,6 @@ var heroFn = function helloFn(req, res) {
 };
 
 
-
 exports.getHeroes = (req, res) => {
     var corsFn = cors();
     corsFn(req, res, function() {
@@ -33,7 +32,6 @@ exports.getHeroes = (req, res) => {
     });
 
 };
-
 
 
 ```
@@ -49,5 +47,6 @@ exports.getHeroes = (req, res) => {
 ## upload.sh
 ```bash
 #!/bin/bash
-gcloud beta functions deploy getHeros --trigger-http
+gcloud beta functions deploy getHeroes --trigger-http
+
 ```
